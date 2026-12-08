@@ -1,0 +1,2147 @@
+{
+  "standard": "nasij-xr-package/v1",
+  "generated_at": "2026-12-08T11:59:14.479Z",
+  "project": {
+    "id": "72e8632a-9ac6-5654-b060-c41f56d04d49",
+    "title": "قانون نيوتن الثالث وحفظ الزخم",
+    "section": "F",
+    "languages": [
+      "العربية"
+    ],
+    "devices": "Meta Quest 3 / PICO 4 + الويب (WebXR)",
+    "experience_type": "واقع افتراضي غامر"
+  },
+  "outcomes": [
+    {
+      "id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+      "code": "LO-1",
+      "text": "أن يسحب الطالب المتزلج بقوة ثابتة ويقيس الزمن عند العلامات ويكرر بكتل مختلفة، ويحسب الزخم قبل التقاط الكرة وبعده"
+    },
+    {
+      "id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+      "code": "LO-2",
+      "text": "أن يفسّر الطالب القانون الثالث لنيوتن وقانون حفظ الزخم ويطبقهما على المتزلج"
+    },
+    {
+      "id": "ea9f7d9f-3f6a-42e6-af90-73741a442246",
+      "code": "LO-3",
+      "text": "أن يلتزم الطالب بالخوذة وواقيات الذراع والساق وبالتزلج على أرضية مستوية ملساء"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "de5f9a43-0445-402c-87df-936938509909",
+      "index": 1,
+      "title": "التهيئة: الحائط يدفعك",
+      "purpose": "baseline",
+      "priority": 1,
+      "teaching_method": "TM-01",
+      "objective_outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+      "environment": {
+        "asset_id": "59488838-b5f2-4e1b-81d7-b7c79a4ece76",
+        "code": "ENV-001",
+        "zone": "ممر التزلج",
+        "state": "هادئ قبل الحصة",
+        "delta": "المعلم بجانب حائط المختبر، وعلى الشاشة متزلج وكرات بلياردو."
+      },
+      "estimated_seconds": 92,
+      "review_status": "approved_scientific",
+      "shots": [
+        {
+          "id": "36f2a3f9-237d-46b8-81bd-3fd5a33ce199",
+          "index": 1,
+          "start_seconds": 0,
+          "duration_seconds": 32,
+          "title": "الحائط يدفعك",
+          "happening": "يقف المعلم بجانب حائط المختبر ويدفعه بيده، ثم تعرض الشاشة كرة بلياردو بيضاء تصطدم بكرة أخرى فتتباطأ الأولى وتتحرك الثانية، ثم تتوقف الصورة عند الزلاجة في ممر التزلج.",
+          "voice": "أهلاً بك في مختبر العلوم. حين أدفع هذا الحائط، هل تصدق أن الحائط يدفعني أيضاً؟ وحين تصطدم كرة بأخرى، أين يذهب جزء من حركتها؟ سؤالنا اليوم كما في كراسة التجارب: كيف تؤثر القوة وكتلة المتزلج في تسارعه؟ ثم نرى كيف تؤثر القوى بين الأجسام في أزواج، وكيف ينتقل الزخم من جسم إلى آخر.",
+          "speaker": {
+            "kind": "character",
+            "asset_id": "81d6ecd2-e666-4f8e-a7fd-a0a385a1fc34",
+            "code": "CHR-011"
+          },
+          "interaction_pattern": "IP-01",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "القوة والكتلة والتسارع، ثم الفعل ورد الفعل والزخم",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "تقريب من غرض الكراسة (دفع المتزلج: القوة والكتلة والتسارع، ص 81؛ كتاب الطالب ص 90): عُدّل الهدف والتمهيد والاستنتاج والخلاصات ليتقدمها أثر القوة والكتلة في التسارع. وما بقي مختلفاً عن الكراسة: عنوان السيناريو وحقل الدرس في القائمة وaudience ما زالت على «القانون الثالث وحفظ الزخم»؛ ولقطة التقاط الكرة 3.4 وسهما الفعل ورد الفعل في 3.3 وسؤال البداية 1.3 و5.6 وأغلب أسئلة الاختبار الختامي إثراء من كتاب الطالب (ص 93–95 و122–123) لا من الكراسة؛ ولا تعرض الرحلات تكرار السحب بقوة ثابتة جديدة (الخطوة الأخيرة في الكراسة) لأن ذلك يتطلب لقطة جديدة. القرار في إعادة التأطير الكاملة للمراجِعة.",
+          "track": []
+        },
+        {
+          "id": "0d30043c-3425-4603-89e7-38cc0e8de864",
+          "index": 2,
+          "start_seconds": 32,
+          "duration_seconds": 26,
+          "title": "خطآن في المحطة",
+          "happening": "تحوم الكرة المرشدة فوق ممر التزلج: طالب يقف على الزلاجة دون خوذة ولا واقيات، وطالبة تجهز السحب على جزء مائل من الأرضية فيه حقائب ملقاة. وعلى الأرض أيضاً الشريط اللاصق والعصا المترية.",
+          "voice": "قبل أن تبدأ: في هذه المحطة خطآن في السلامة. ابحث عنهما وأشّر على كل منهما.",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-03",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "اكتشف خطأين",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "f2a3ca9a-2a72-455b-ab00-1004ca4ecab0"
+          ],
+          "director_note": "هدفان: التزلج دون معدات السلامة، وإجراء السحب على أرضية غير مستوية فيها عوائق. المشتتات: الشريط اللاصق، العصا المترية. تلميحة بعد 6 ثوانٍ.",
+          "track": [
+            {
+              "item_id": "620636f7-c1b5-4d73-b065-c7d024a20638",
+              "label": "اكتشاف خطأي السلامة قبل البدء",
+              "method": "AM-03",
+              "max": 20,
+              "critical": true,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "ad8645c4-65ef-4a2d-93e3-a1e70ee9fd85",
+          "index": 3,
+          "start_seconds": 58,
+          "duration_seconds": 34,
+          "title": "سؤال البداية",
+          "happening": "تتوقف الكرة المرشدة بين يد تدفع الحائط وسهمين متعاكسين، ولوحة الاختيار بأربعة خيارات.",
+          "voice": "قبل أن تجرّب: عندما تدفع حائطاً بيدك بقوة، ماذا يحدث بحسب القانون الثالث لنيوتن؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "أنت والحائط؟",
+          "options": [
+            {
+              "id": "o1_3_1",
+              "text": "لا يؤثر الحائط فيك بأي قوة",
+              "value": 0,
+              "feedback": "ستختبر ذلك بنفسك بعد قليل.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o1_3_2",
+              "text": "يدفعك الحائط بقوة أكبر من قوتك",
+              "value": 0,
+              "feedback": "ستختبر ذلك بنفسك بعد قليل.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o1_3_3",
+              "text": "تلغي قوة الحائط قوتك فلا يحدث شيء",
+              "value": 0,
+              "feedback": "ستختبر ذلك بنفسك بعد قليل.",
+              "error_code": "E-M3-N3-01",
+              "harmful": false
+            },
+            {
+              "id": "o1_3_4",
+              "text": "يدفعك الحائط بقوة مساوية لقوتك ومعاكسة لها في الاتجاه",
+              "value": 1,
+              "feedback": "إجابتك ستُختبر بالتجربة بعد قليل.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "قبلي يُسجَّل بلا خصم؛ يتكرر بعدياً في الرحلة الأخيرة.",
+          "track": [
+            {
+              "item_id": "6413ba9b-52af-41bd-88b3-7ec0ea8033c6",
+              "label": "القبلي: القانون الثالث لنيوتن",
+              "method": "AM-12",
+              "max": 10,
+              "critical": false,
+              "recorded_only": true,
+              "time_target_seconds": null
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "620636f7-c1b5-4d73-b065-c7d024a20638",
+          "shot_id": "0d30043c-3425-4603-89e7-38cc0e8de864",
+          "outcome_id": "ea9f7d9f-3f6a-42e6-af90-73741a442246",
+          "method": "AM-03",
+          "label": "اكتشاف خطأي السلامة قبل البدء",
+          "weight": 2,
+          "critical": true,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "6413ba9b-52af-41bd-88b3-7ec0ea8033c6",
+          "shot_id": "ad8645c4-65ef-4a2d-93e3-a1e70ee9fd85",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-12",
+          "label": "القبلي: القانون الثالث لنيوتن",
+          "weight": 1,
+          "critical": false,
+          "recorded_only": true,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "51246eaf-a726-4021-8c39-d8ba75d1021b",
+      "index": 2,
+      "title": "خطّط لرصدك",
+      "purpose": "formative",
+      "priority": 2,
+      "teaching_method": "TM-13",
+      "objective_outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+      "environment": {
+        "asset_id": "59488838-b5f2-4e1b-81d7-b7c79a4ece76",
+        "code": "ENV-001",
+        "zone": "ممر التزلج",
+        "state": "أثناء التجربة",
+        "delta": "ممر التزلج بعلاماته، والزلاجة ومعدات السلامة والميزان النابضي."
+      },
+      "estimated_seconds": 94,
+      "review_status": "approved_scientific",
+      "shots": [
+        {
+          "id": "9e2c11d9-6753-496a-80f4-93256e6dbaeb",
+          "index": 1,
+          "start_seconds": 0,
+          "duration_seconds": 30,
+          "title": "أدوات التجربة",
+          "happening": "يقلّب الطالب الأدوات فتظهر بطاقة اسم كل منها: معدات السلامة للتزلج (خوذة وواقيات الذراع والساق)، وميزان نابضي، وساعة وقف، وزلاجة ذات عجلات، وشريط لاصق، وعصا مترية.",
+          "voice": "هذه أدوات تجربتك كما في كراسة التجارب العملية. افحص كل أداة قبل أن تبدأ.",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-04",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "خوذة وواقيات · ميزان نابضي · ساعة وقف · زلاجة · شريط لاصق · عصا مترية",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "لا يتقدم الطالب قبل فحص الأدوات (الكراسة ص 81). الكرة في اللقطة 3-4 من مثال كتاب الطالب لا من قائمة الكراسة.",
+          "track": []
+        },
+        {
+          "id": "11b04c6f-ab1a-4a15-aa02-862ec0e6c603",
+          "index": 2,
+          "start_seconds": 30,
+          "duration_seconds": 32,
+          "title": "كيف تختبر أثر الكتلة؟",
+          "happening": "لوحة تصميم عليها الممر بعلاماته والزلاجة والميزان وأربعة خيارات لطريقة العمل.",
+          "voice": "تريد أن تعرف أثر كتلة المتزلج في حركته. كيف تعمل؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "قوة ثابتة ← زمن العلامات ← كتلة أخرى",
+          "options": [
+            {
+              "id": "o2_2_1",
+              "text": "أسحب كل متزلج بقوة مختلفة",
+              "value": 0,
+              "feedback": "راجع خطة التجربة.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o2_2_2",
+              "text": "أدفع المتزلج مرة واحدة وأتركه",
+              "value": 0,
+              "feedback": "راجع خطة التجربة.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o2_2_3",
+              "text": "أقيس طول المتزلج",
+              "value": 0,
+              "feedback": "راجع خطة التجربة.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o2_2_4",
+              "text": "أسحب المتزلج بقوة ثابتة يقيسها الميزان وأقيس الزمن عند كل علامة، ثم أكرر مع متزلج مختلف الكتلة بالقوة نفسها",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "",
+          "track": [
+            {
+              "item_id": "b8a87446-c708-4e15-810e-671aa43d8d6c",
+              "label": "تصميم التجربة",
+              "method": "AM-04",
+              "max": 20,
+              "critical": true,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "1d079af5-5266-4620-9ea8-eb29e30e31a8",
+          "index": 3,
+          "start_seconds": 62,
+          "duration_seconds": 32,
+          "title": "فرضيتك",
+          "happening": "لوحة الفرضية عائمة، وفوقها متزلجان أحدهما أثقل، وميزان نابضي بالقراءة نفسها لكل منهما.",
+          "voice": "كوّن فرضيتك: إذا سحبت متزلجاً أثقل بالقوة الثابتة نفسها، فكيف يكون زمن وصوله إلى علامة 15 م مقارنة بالمتزلج الأخف؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "توقعك قبل التجربة",
+          "options": [
+            {
+              "id": "o2_3_1",
+              "text": "أقصر لأنه أثقل",
+              "value": 0,
+              "feedback": "ستختبر ذلك بنفسك بعد قليل.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o2_3_2",
+              "text": "أطول لأن تسارعه أقل",
+              "value": 1,
+              "feedback": "فرضية قابلة للاختبار.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o2_3_3",
+              "text": "الزمن نفسه",
+              "value": 0,
+              "feedback": "ستختبر ذلك بنفسك بعد قليل.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o2_3_4",
+              "text": "لن يتحرك أبداً",
+              "value": 0,
+              "feedback": "ستختبر ذلك بنفسك بعد قليل.",
+              "error_code": "E-M3-N3-01",
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "فرضية تُسجَّل في مقياس وتُستعاد في الاستنتاج.",
+          "track": [
+            {
+              "item_id": "e779926e-53a0-49ce-a41f-844bc5362fd6",
+              "label": "صياغة الفرضية واختيارها",
+              "method": "AM-04",
+              "max": 10,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "b8a87446-c708-4e15-810e-671aa43d8d6c",
+          "shot_id": "11b04c6f-ab1a-4a15-aa02-862ec0e6c603",
+          "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+          "method": "AM-04",
+          "label": "تصميم التجربة",
+          "weight": 2,
+          "critical": true,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "e779926e-53a0-49ce-a41f-844bc5362fd6",
+          "shot_id": "1d079af5-5266-4620-9ea8-eb29e30e31a8",
+          "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+          "method": "AM-04",
+          "label": "صياغة الفرضية واختيارها",
+          "weight": 1,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "3ab24498-2c8d-4d26-944e-b466f2571094",
+      "index": 3,
+      "title": "التجربة: السحب والالتقاط على الزلاجة",
+      "purpose": "formative",
+      "priority": 1,
+      "teaching_method": "TM-07",
+      "objective_outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+      "environment": {
+        "asset_id": "59488838-b5f2-4e1b-81d7-b7c79a4ece76",
+        "code": "ENV-001",
+        "zone": "ممر التزلج",
+        "state": "أثناء التجربة",
+        "delta": "المتزلج يتحرك بين العلامات، ثم يلتقط الكرة."
+      },
+      "estimated_seconds": 186,
+      "review_status": "approved_scientific",
+      "shots": [
+        {
+          "id": "20943ea6-f04f-43d7-be90-5cb5ee422ab3",
+          "index": 1,
+          "start_seconds": 0,
+          "duration_seconds": 18,
+          "title": "خطوات دفع المتزلج",
+          "happening": "تتوقف التجربة لحظة، وتظهر أمامي لوحة تشرح ما سأحتاجه في الخطوة القادمة.",
+          "voice": "أضع علامات عند 0 و5 و10 و15 م، ويقف متزلج عند الصفر ممسكاً خطاف الميزان النابضي، ويسحبه زميل بقوة ثابتة عبر المسافة كلها، فأقيس الزمن عند كل علامة وأسجل قراءة الميزان، ثم أكرر مع متزلجين مختلفي الكتلة بالقوة نفسها،",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-01",
+          "target_asset": null,
+          "on_screen_text": "",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "73be36db-948e-43b4-a829-7e167664193d"
+          ],
+          "director_note": "لقطة تعلّم تسبق السؤال. تُعرض المعرفة ولا يُطلب من المتدرب قرار.",
+          "track": []
+        },
+        {
+          "id": "2d330419-5ab3-4566-84d0-7905ba17da5e",
+          "index": 2,
+          "start_seconds": 18,
+          "duration_seconds": 2,
+          "title": "خطوات دفع المتزلج تتمة",
+          "happening": "تتوقف التجربة لحظة، وتظهر أمامي لوحة تشرح ما سأحتاجه في الخطوة القادمة.",
+          "voice": "ثم بقوة ثابتة جديدة.",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-01",
+          "target_asset": null,
+          "on_screen_text": "",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "73be36db-948e-43b4-a829-7e167664193d"
+          ],
+          "director_note": "لقطة تعلّم تسبق السؤال. تُعرض المعرفة ولا يُطلب من المتدرب قرار.",
+          "track": []
+        },
+        {
+          "id": "be0f6db3-eeba-4a1a-9167-94632a69e9ac",
+          "index": 3,
+          "start_seconds": 20,
+          "duration_seconds": 34,
+          "title": "رتّب خطوات التجربة",
+          "happening": "بطاقات مبعثرة فوق الممر: أضع علامات عند 0 و5 و10 و15 م على أرضية مستوية ملساء؛ يقف المتزلج عند الصفر ممسكاً خطاف الميزان ويمسكه زميل من الخلف؛ يسحبه زميل ثالث بقوة ثابتة عبر المسافة كلها وأقيس الزمن عند كل علامة؛ أكرر مع متزلج مختلف الكتلة بالقوة نفسها.",
+          "voice": "رتّب خطوات التجربة كما وردت في كراسة التجارب العملية.",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-06",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "العلامات ← التهيؤ ← السحب والقياس ← التكرار",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "73be36db-948e-43b4-a829-7e167664193d"
+          ],
+          "director_note": "الترتيب الصحيح كما في المصدر؛ خطأ واحد يعيد البطاقات مع تلميح.",
+          "track": [
+            {
+              "item_id": "33075d4f-3ac7-46e1-965c-c795175067f8",
+              "label": "ترتيب خطوات التجربة",
+              "method": "AM-02",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "35f922b9-2288-48da-bd18-0a587b5ff437",
+          "index": 4,
+          "start_seconds": 54,
+          "duration_seconds": 44,
+          "title": "سحب المتزلج الأول",
+          "happening": "يرتدي المتزلج الخوذة والواقيات، ويسحبه الزميل بقوة ثابتة تُظهرها قراءة الميزان 40 نيوتن، فيتحرك ويزداد ابتعاده بين العلامات. تسجل الساعة: 5 م في 3 ث، و10 م في 4.3 ث، و15 م في 5.2 ث.",
+          "voice": "سحبت المتزلج بقوة ثابتة. ماذا يحدث لسرعته بين العلامات؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-05",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "0 ← 5 ← 10 ← 15 م",
+          "options": [
+            {
+              "id": "o3_2_1",
+              "text": "تبقى ثابتة",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_2_2",
+              "text": "تتناقص",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_2_3",
+              "text": "تزداد، فيقطع كل 5 م في زمن أقل",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_2_4",
+              "text": "يتوقف المتزلج",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "القوة والأزمنة تمثيلية تحتاج مراجعة علمية. الأزمنة متسقة حركياً وتُبقى مع نظرة المراجِعة؛ لكن كتلة المتزلج الأول الضمنية مع الزلاجة (نحو 36 كجم دون احتكاك بقوة 40 نيوتن) صغيرة لطالب في الصف الثالث المتوسط، فيُستحسن عند المراجعة رفع القوة إلى نحو 60 نيوتن أو إطالة الأزمنة قليلاً.",
+          "track": [
+            {
+              "item_id": "a6965908-9cdc-4681-b595-37cc46c9cf4e",
+              "label": "رصد الحركة بقوة ثابتة",
+              "method": "AM-01",
+              "max": 20,
+              "critical": true,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "31100f0c-22c7-44c0-a2a5-9711d8ed0f5a",
+          "index": 5,
+          "start_seconds": 98,
+          "duration_seconds": 44,
+          "title": "متزلج أثقل",
+          "happening": "يكرر الطلاب السحب بالقوة نفسها 40 نيوتن مع متزلج أكبر كتلة. تسجل الساعة وصوله إلى 15 م في 6.4 ث. وفي الوقت نفسه يظهر سهمان على الميزان: الساحب يشد المتزلج، والمتزلج يشد الساحب بالقوة نفسها في الاتجاه المعاكس.",
+          "voice": "قارن زمن المتزلج الأثقل بزمن الأول، ولاحظ سهمي القوة على الميزان. ماذا تلاحظ؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "أخف ↔ أثقل · فعل ↔ رد فعل",
+          "options": [
+            {
+              "id": "o3_3_1",
+              "text": "الأثقل استغرق زمناً أطول، والقوتان على الميزان متساويتان متعاكستان",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_3_2",
+              "text": "الأثقل أسرع، والقوتان مختلفتان",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_3_3",
+              "text": "الزمن نفسه، ولا قوة على الساحب",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_3_4",
+              "text": "القوتان ألغت إحداهما الأخرى فلم يتحرك",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": "E-M3-N3-01",
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "الأزمنة تمثيلية تحتاج مراجعة علمية؛ سهما الفعل ورد الفعل توضيح من كتاب الطالب لا قياس في الكراسة.",
+          "track": [
+            {
+              "item_id": "82741d0b-30aa-4782-bf67-ed60bd7d224c",
+              "label": "أثر الكتلة وزوج القوى",
+              "method": "AM-01",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "1ff53605-2c0c-450e-aa5d-6b2b6e36ff01",
+          "index": 6,
+          "start_seconds": 142,
+          "duration_seconds": 44,
+          "title": "التقاط الكرة",
+          "happening": "يقف المتزلج الساكن على المزالج، وكتلته 48 كجم، فيقذف إليه زميل كرة كتلتها 2 كجم بسرعة 5 م/ث شرقاً. يلتقطها فيتحرك هو والكرة معاً شرقاً ببطء. تحسب اللوحة: الزخم قبل = 2 × 5 = 10 كجم.م/ث، وبعد = 50 كجم × السرعة.",
+          "voice": "بحسب قانون حفظ الزخم، ما سرعة المتزلج والكرة معاً بعد الالتقاط؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "10 = 50 × ع",
+          "options": [
+            {
+              "id": "o3_4_1",
+              "text": "5 م/ث",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_4_2",
+              "text": "0.2 م/ث شرقاً",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o3_4_3",
+              "text": "صفر، فالزخم يضيع",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": "E-M3-N3-02",
+              "harmful": false
+            },
+            {
+              "id": "o3_4_4",
+              "text": "10 م/ث",
+              "value": 0,
+              "feedback": "راجع ما لاحظته.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "الأعداد من مثال كتاب الطالب (الفصل التاسع، الدرس الثالث)؛ الناتج حساب مباشر ويُهمل الاحتكاك.",
+          "track": [
+            {
+              "item_id": "e9254f24-bda4-452d-8cc5-86c92ba5a7b0",
+              "label": "تطبيق حفظ الزخم",
+              "method": "AM-01",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "33075d4f-3ac7-46e1-965c-c795175067f8",
+          "shot_id": "be0f6db3-eeba-4a1a-9167-94632a69e9ac",
+          "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+          "method": "AM-02",
+          "label": "ترتيب خطوات التجربة",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "a6965908-9cdc-4681-b595-37cc46c9cf4e",
+          "shot_id": "35f922b9-2288-48da-bd18-0a587b5ff437",
+          "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+          "method": "AM-01",
+          "label": "رصد الحركة بقوة ثابتة",
+          "weight": 2,
+          "critical": true,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "82741d0b-30aa-4782-bf67-ed60bd7d224c",
+          "shot_id": "31100f0c-22c7-44c0-a2a5-9711d8ed0f5a",
+          "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+          "method": "AM-01",
+          "label": "أثر الكتلة وزوج القوى",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "e9254f24-bda4-452d-8cc5-86c92ba5a7b0",
+          "shot_id": "1ff53605-2c0c-450e-aa5d-6b2b6e36ff01",
+          "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+          "method": "AM-01",
+          "label": "تطبيق حفظ الزخم",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "dec943ed-cae9-415d-9c87-d9a1250d36b6",
+      "index": 4,
+      "title": "الاستنتاج: القوة والكتلة والتسارع، ثم أين يذهب الزخم؟",
+      "purpose": "formative",
+      "priority": 1,
+      "teaching_method": "TM-05",
+      "objective_outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+      "environment": {
+        "asset_id": "59488838-b5f2-4e1b-81d7-b7c79a4ece76",
+        "code": "ENV-001",
+        "zone": "ممر التزلج",
+        "state": "بعد التجربة",
+        "delta": "لوحة الجدولين وحساب الزخم على الشاشة."
+      },
+      "estimated_seconds": 158,
+      "review_status": "approved_scientific",
+      "shots": [
+        {
+          "id": "18ffe7c4-934d-427f-b414-f7a0a353fa54",
+          "index": 1,
+          "start_seconds": 0,
+          "duration_seconds": 17,
+          "title": "القانون الثالث لنيوتن",
+          "happening": "تتوقف التجربة لحظة، وتظهر أمامي لوحة تشرح ما سأحتاجه في الخطوة القادمة.",
+          "voice": "إذا أثر جسم بقوة في جسم آخر فإن الجسم الثاني يؤثر في الأول بقوة مساوية لها في المقدار ومعاكسة لها في الاتجاه، فعندما تدفع الحائط يدفعك بقوة مساوية، وقوتا الفعل ورد الفعل لا تلغي إحداهما الأخرى.",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-01",
+          "target_asset": null,
+          "on_screen_text": "",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "3c40983c-fd88-49a1-9988-24a22cae51e5"
+          ],
+          "director_note": "لقطة تعلّم تسبق السؤال. تُعرض المعرفة ولا يُطلب من المتدرب قرار.",
+          "track": []
+        },
+        {
+          "id": "10c1784b-2536-42bf-8192-8a2473a70ab4",
+          "index": 2,
+          "start_seconds": 17,
+          "duration_seconds": 16,
+          "title": "الزخم وحفظه",
+          "happening": "تتوقف التجربة لحظة، وتظهر أمامي لوحة تشرح ما سأحتاجه في الخطوة القادمة.",
+          "voice": "الزخم حاصل ضرب كتلة الجسم في سرعته المتجهة ووحدته كجم.م/ث، وبحسب قانون حفظ الزخم يبقى الزخم الكلي لمجموعة أجسام ثابتاً ما لم تؤثر فيها قوى خارجية، وفي التصادم ينتقل الزخم من جسم إلى آخر.",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-01",
+          "target_asset": null,
+          "on_screen_text": "",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "675224b3-7305-4abe-81d4-bd9e6629ef91"
+          ],
+          "director_note": "لقطة تعلّم تسبق السؤال. تُعرض المعرفة ولا يُطلب من المتدرب قرار.",
+          "track": []
+        },
+        {
+          "id": "296b3bad-2736-4be7-a66e-dc2b006f7093",
+          "index": 3,
+          "start_seconds": 33,
+          "duration_seconds": 38,
+          "title": "قارن بفرضيتك",
+          "happening": "لوحة البيانات تعرض جدولي الزمن للمتزلجين وحساب الزخم، وتُستعاد فرضية الطالب بجانبها.",
+          "voice": "قارن نتيجتك بفرضيتك: هل استغرق المتزلج الأثقل زمناً أطول بالقوة نفسها كما توقعت؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "قارن بفرضيتك · توقعك ↔ نتيجتك",
+          "options": [
+            {
+              "id": "o4_1_1",
+              "text": "استغرق زمناً أقصر",
+              "value": 0,
+              "feedback": "راجع الجدولين.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o4_1_2",
+              "text": "نعم إن توقعت زمناً أطول لأن تسارعه أقل",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o4_1_3",
+              "text": "لم يتحرك",
+              "value": 0,
+              "feedback": "راجع نتائجك.",
+              "error_code": "E-M3-N3-01",
+              "harmful": false
+            },
+            {
+              "id": "o4_1_4",
+              "text": "لا يمكن المقارنة",
+              "value": 0,
+              "feedback": "راجع نتائجك.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "3c40983c-fd88-49a1-9988-24a22cae51e5",
+            "675224b3-7305-4abe-81d4-bd9e6629ef91"
+          ],
+          "director_note": "تُستعاد فرضية الطالب من الرحلة 2 ويقارنها بنتيجته.",
+          "track": [
+            {
+              "item_id": "9a1fd6ce-21f0-4049-b518-66c3f9a9e494",
+              "label": "مقارنة النتيجة بالفرضية",
+              "method": "AM-04",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "695b28fb-a558-485a-b8e4-7e60fe730c10",
+          "index": 4,
+          "start_seconds": 71,
+          "duration_seconds": 40,
+          "title": "أين تذهب القوة والزخم؟",
+          "happening": "تتحول الصورة إلى رسم: سهمان متساويان متعاكسان بين الساحب والمتزلج، ثم الكرة تنقل زخمها إلى المتزلج فيتساوى مجموع الزخم قبل الالتقاط وبعده، ثم صاروخ يدفع غازاته إلى الأسفل فتدفعه إلى الأعلى.",
+          "voice": "استنتج: ماذا يعلمنا المتزلج عن أثر القوة والكتلة في التسارع، ثم عن القانون الثالث لنيوتن وحفظ الزخم؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "كتلة أكبر ← تسارع أقل · فعل = رد فعل · الزخم الكلي ثابت",
+          "options": [
+            {
+              "id": "o4_2_1",
+              "text": "الجسم الأكبر كتلة يتسارع أقل بالقوة نفسها، والقوى تؤثر في أزواج متساوية متعاكسة في جسمين مختلفين، والزخم ينتقل بين الأجسام ويبقى مجموعه ثابتاً ما لم تؤثر قوى خارجية",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o4_2_2",
+              "text": "رد الفعل يلغي الفعل دائماً",
+              "value": 0,
+              "feedback": "راجع استنتاجك.",
+              "error_code": "E-M3-N3-01",
+              "harmful": false
+            },
+            {
+              "id": "o4_2_3",
+              "text": "الزخم يضيع عند كل تصادم",
+              "value": 0,
+              "feedback": "راجع استنتاجك.",
+              "error_code": "E-M3-N3-02",
+              "harmful": false
+            },
+            {
+              "id": "o4_2_4",
+              "text": "الجسم الأثقل يتسارع أكثر بالقوة نفسها",
+              "value": 0,
+              "feedback": "راجع استنتاجك.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "3c40983c-fd88-49a1-9988-24a22cae51e5",
+            "675224b3-7305-4abe-81d4-bd9e6629ef91"
+          ],
+          "director_note": "النص من كتاب الطالب، الفصل العاشر الدرس الثاني، والفصل التاسع الدرس الثالث.",
+          "track": [
+            {
+              "item_id": "41413bf6-3830-4b6c-880e-8d9ec932c07f",
+              "label": "استنتاج القانونين",
+              "method": "AM-04",
+              "max": 30,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "87751b7f-8efa-443d-8fed-376ee3c62695",
+          "index": 5,
+          "start_seconds": 111,
+          "duration_seconds": 36,
+          "title": "من المختبر إلى الحياة",
+          "happening": "يعود المعلم إلى الشاشة: طائر يدفع الهواء بجناحيه إلى الأسفل فيرتفع، ثم صاروخ ينطلق، ثم كرات بلياردو تتباطأ على الطاولة.",
+          "voice": "الطائر يدفع الهواء بجناحيه إلى الأسفل فيدفعه الهواء إلى الأعلى، والصاروخ يدفع غازاته فتدفعه. وحين تضرب كرة البلياردو البيضاء كرة أخرى تنقل إليها جزءاً من زخمها، ثم يبطئ الاحتكاك الكرات لأنه قوة خارجية. أنت اليوم رأيت على زلاجة كيف تحدد القوة والكتلة التسارع، ثم رأيت أزواج القوى وحفظ الزخم.",
+          "speaker": {
+            "kind": "character",
+            "asset_id": "81d6ecd2-e666-4f8e-a7fd-a0a385a1fc34",
+            "code": "CHR-011"
+          },
+          "interaction_pattern": "IP-01",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "أزواج القوى في حياتنا",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "",
+          "track": []
+        },
+        {
+          "id": "d017cf48-89d1-43e8-8899-17e54c726b62",
+          "index": 6,
+          "start_seconds": 147,
+          "duration_seconds": 11,
+          "title": "السلامة في التزلج",
+          "happening": "قبل الاختبار الختامي، تظهر أمامي لوحة تراجع فكرة سأحتاجها.",
+          "voice": "ألبس معدات السلامة للتزلج: الخوذة وواقيات الذراع والساق، وأتأكد أن الأرضية مستوية وملساء وأفقية وخالية من العوائق، وأحافظ على ثبات اتجاهي وأبقي الزلاجتين متوازيتين.",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-01",
+          "target_asset": null,
+          "on_screen_text": "",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "f2a3ca9a-2a72-455b-ab00-1004ca4ecab0"
+          ],
+          "director_note": "لقطة تعلّم تسبق السؤال. تُعرض المعرفة ولا يُطلب من المتدرب قرار.",
+          "track": []
+        }
+      ],
+      "items": [
+        {
+          "id": "9a1fd6ce-21f0-4049-b518-66c3f9a9e494",
+          "shot_id": "296b3bad-2736-4be7-a66e-dc2b006f7093",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-04",
+          "label": "مقارنة النتيجة بالفرضية",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "41413bf6-3830-4b6c-880e-8d9ec932c07f",
+          "shot_id": "695b28fb-a558-485a-b8e4-7e60fe730c10",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-04",
+          "label": "استنتاج القانونين",
+          "weight": 3,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "2a503d4c-9b61-47b8-b596-3ce23bf869f2",
+      "index": 5,
+      "title": "الاختبار الختامي والاستخلاص",
+      "purpose": "summative",
+      "priority": 1,
+      "teaching_method": "TM-10",
+      "objective_outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+      "environment": {
+        "asset_id": "59488838-b5f2-4e1b-81d7-b7c79a4ece76",
+        "code": "ENV-001",
+        "zone": "السبورة وشاشة العرض",
+        "state": "بعد التجربة",
+        "delta": "لوحة الاختبار الختامي على الشاشة، والمعلم بجانب السبورة."
+      },
+      "estimated_seconds": 194,
+      "review_status": "approved_scientific",
+      "shots": [
+        {
+          "id": "f4dd7d28-54b4-4a13-b1ff-ead927d0c212",
+          "index": 1,
+          "start_seconds": 0,
+          "duration_seconds": 26,
+          "title": "السؤال 1",
+          "happening": "تظهر لوحة الاختبار على الشاشة بالسؤال وخياراته الأربعة.",
+          "voice": "ما زخم قطار كتلته 10000 كجم يتحرك شرقاً بسرعة 15 م/ث؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "الزخم = الكتلة × السرعة",
+          "options": [
+            {
+              "id": "o5_1_1",
+              "text": "150000 كجم.م/ث شرقاً",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_1_2",
+              "text": "10015 كجم.م/ث",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_1_3",
+              "text": "666 كجم.م/ث",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_1_4",
+              "text": "15 كجم.م/ث",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "",
+          "track": [
+            {
+              "item_id": "01f20009-30b0-4801-92f3-652e9a5ff50b",
+              "label": "السؤال 1: حساب الزخم",
+              "method": "AM-06",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "aebd808c-d46f-4176-adbd-39795355b196",
+          "index": 2,
+          "start_seconds": 26,
+          "duration_seconds": 26,
+          "title": "السؤال 2",
+          "happening": "تظهر لوحة الاختبار على الشاشة بالسؤال وخياراته الأربعة.",
+          "voice": "متى يبقى الزخم الكلي لمجموعة أجسام ثابتاً؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "حفظ الزخم",
+          "options": [
+            {
+              "id": "o5_2_1",
+              "text": "دائماً مهما أثرت قوى خارجية",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_2_2",
+              "text": "ما لم تؤثر فيها قوى خارجية",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_2_3",
+              "text": "عند توقف الأجسام فقط",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_2_4",
+              "text": "لا يبقى ثابتاً أبداً",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": "E-M3-N3-02",
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "",
+          "track": [
+            {
+              "item_id": "00929272-fdb8-41e3-abdf-8bc02a72e23e",
+              "label": "السؤال 2: شرط حفظ الزخم",
+              "method": "AM-06",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "35590380-2942-4afe-a1e6-c2caa50663cb",
+          "index": 3,
+          "start_seconds": 52,
+          "duration_seconds": 28,
+          "title": "السؤال 3",
+          "happening": "تظهر لوحة الاختبار على الشاشة بالسؤال وخياراته الأربعة.",
+          "voice": "لماذا لا تلغي قوة الفعل قوة رد الفعل رغم تساويهما؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "الفعل ورد الفعل",
+          "options": [
+            {
+              "id": "o5_3_1",
+              "text": "لأن إحداهما أكبر دائماً",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_3_2",
+              "text": "لأنهما في الاتجاه نفسه",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_3_3",
+              "text": "لأنهما تؤثران في جسمين مختلفين",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_3_4",
+              "text": "لأنهما تلغيان بعضهما فعلاً",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": "E-M3-N3-01",
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "",
+          "track": [
+            {
+              "item_id": "714bfdf5-11a7-42e0-9c42-4650cd3882a5",
+              "label": "السؤال 3: زوج القوى",
+              "method": "AM-06",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "bf3c3d60-3e38-4fcd-95c0-0c460ef02c34",
+          "index": 4,
+          "start_seconds": 80,
+          "duration_seconds": 28,
+          "title": "السؤال 4",
+          "happening": "تظهر لوحة الاختبار على الشاشة بالسؤال وخياراته الأربعة.",
+          "voice": "سحبت متزلجين بالقوة نفسها، فتسارع الأول أكثر من الثاني. ماذا تستنتج؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "الكتلة والتسارع",
+          "options": [
+            {
+              "id": "o5_4_1",
+              "text": "كتلة الأول أكبر",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_4_2",
+              "text": "كتلة الأول أصغر",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_4_3",
+              "text": "كتلتاهما متساويتان",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_4_4",
+              "text": "لا علاقة للكتلة بالتسارع",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "",
+          "track": [
+            {
+              "item_id": "4c6588d5-69d5-4a62-9265-7dcc543b6457",
+              "label": "السؤال 4: الكتلة والتسارع",
+              "method": "AM-06",
+              "max": 20,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "b5a5af6e-c993-4e6b-ac6b-848dc2b49d50",
+          "index": 5,
+          "start_seconds": 108,
+          "duration_seconds": 28,
+          "title": "السؤال 5",
+          "happening": "تظهر لوحة الاختبار على الشاشة بالسؤال وخياراته الأربعة.",
+          "voice": "جاء دورك لتقف على الزلاجة. ما الصواب؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "قبل التزلج",
+          "options": [
+            {
+              "id": "o5_5_1",
+              "text": "أقف عليها دون خوذة لأن المسافة قصيرة",
+              "value": 0,
+              "feedback": "السقوط قد يصيبك.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_5_2",
+              "text": "ألبس الخوذة وواقيات الذراع والساق وأتأكد أن الأرضية مستوية ملساء خالية من العوائق",
+              "value": 1,
+              "feedback": "صحيح.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_5_3",
+              "text": "أتزلج على الجزء المائل لأسرع",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_5_4",
+              "text": "أترك الزلاجتين غير متوازيتين",
+              "value": 0,
+              "feedback": "راجع ما تعلمته.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [
+            "f2a3ca9a-2a72-455b-ab00-1004ca4ecab0"
+          ],
+          "director_note": "",
+          "track": [
+            {
+              "item_id": "8cb8f26a-c297-46af-a92f-6de51a9ff3e5",
+              "label": "السؤال 5: السلامة",
+              "method": "AM-06",
+              "max": 20,
+              "critical": true,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "592194cf-925a-4298-b91a-2dd331731a07",
+          "index": 6,
+          "start_seconds": 136,
+          "duration_seconds": 30,
+          "title": "سؤال البداية مرة أخرى",
+          "happening": "تتوقف الكرة المرشدة بين يد تدفع الحائط وسهمين متعاكسين، ولوحة الاختيار بأربعة خيارات.",
+          "voice": "سؤال البداية من جديد بعد تجربتك: عندما تدفع حائطاً بيدك بقوة، ماذا يحدث بحسب القانون الثالث لنيوتن؟",
+          "speaker": {
+            "kind": "narrator"
+          },
+          "interaction_pattern": "IP-09",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "أنت والحائط؟",
+          "options": [
+            {
+              "id": "o5_6_1",
+              "text": "يدفعك الحائط بقوة مساوية لقوتك ومعاكسة لها في الاتجاه",
+              "value": 1,
+              "feedback": "صحيح: كما يشد الميزان المتزلج ويشده المتزلج بقوة مساوية معاكسة.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_6_2",
+              "text": "تلغي قوة الحائط قوتك فلا يحدث شيء",
+              "value": 0,
+              "feedback": "راجع ما رأيته في التجربة.",
+              "error_code": "E-M3-N3-01",
+              "harmful": false
+            },
+            {
+              "id": "o5_6_3",
+              "text": "يدفعك الحائط بقوة أكبر من قوتك",
+              "value": 0,
+              "feedback": "راجع ما رأيته في التجربة.",
+              "error_code": null,
+              "harmful": false
+            },
+            {
+              "id": "o5_6_4",
+              "text": "لا يؤثر الحائط فيك بأي قوة",
+              "value": 0,
+              "feedback": "راجع ما رأيته في التجربة.",
+              "error_code": null,
+              "harmful": false
+            }
+          ],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "بعدي يُسجَّل بلا خصم للمقارنة مع اللقطة 1-3.",
+          "track": [
+            {
+              "item_id": "f1aeb56e-9fde-49a3-964e-6b12727dc42a",
+              "label": "البعدي: القانون الثالث لنيوتن",
+              "method": "AM-12",
+              "max": 10,
+              "critical": false,
+              "recorded_only": true,
+              "time_target_seconds": null
+            }
+          ]
+        },
+        {
+          "id": "ecf1b156-3611-4622-9ce3-721399106f7f",
+          "index": 7,
+          "start_seconds": 166,
+          "duration_seconds": 28,
+          "title": "اشرح بلسانك",
+          "happening": "يقف المعلم بجانب السبورة وعليها سهما الفعل ورد الفعل وحساب الزخم.",
+          "voice": "قبل أن نختم: اشرح بجملة واحدة لماذا تحرك المتزلج الساكن حين التقط الكرة. أحسنت. طبقت اليوم على زلاجة العلاقة بين القوة والكتلة والتسارع كما في الكراسة، ثم القانون الثالث وحفظ الزخم من كتاب الطالب.",
+          "speaker": {
+            "kind": "character",
+            "asset_id": "81d6ecd2-e666-4f8e-a7fd-a0a385a1fc34",
+            "code": "CHR-011"
+          },
+          "interaction_pattern": "IP-14",
+          "target_asset": {
+            "asset_id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+            "code": "ELM-006"
+          },
+          "on_screen_text": "لماذا تحرك المتزلج؟",
+          "options": [],
+          "frame": {
+            "image_url": null,
+            "pos": {}
+          },
+          "knowledge_card_ids": [],
+          "director_note": "",
+          "track": [
+            {
+              "item_id": "6a3587d4-ca35-472d-9ef2-66b4448242e3",
+              "label": "التقييم الذاتي: شرح انتقال الزخم",
+              "method": "AM-11",
+              "max": 10,
+              "critical": false,
+              "recorded_only": false,
+              "time_target_seconds": null
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "01f20009-30b0-4801-92f3-652e9a5ff50b",
+          "shot_id": "f4dd7d28-54b4-4a13-b1ff-ead927d0c212",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-06",
+          "label": "السؤال 1: حساب الزخم",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "00929272-fdb8-41e3-abdf-8bc02a72e23e",
+          "shot_id": "aebd808c-d46f-4176-adbd-39795355b196",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-06",
+          "label": "السؤال 2: شرط حفظ الزخم",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "714bfdf5-11a7-42e0-9c42-4650cd3882a5",
+          "shot_id": "35590380-2942-4afe-a1e6-c2caa50663cb",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-06",
+          "label": "السؤال 3: زوج القوى",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "4c6588d5-69d5-4a62-9265-7dcc543b6457",
+          "shot_id": "bf3c3d60-3e38-4fcd-95c0-0c460ef02c34",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-06",
+          "label": "السؤال 4: الكتلة والتسارع",
+          "weight": 2,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "8cb8f26a-c297-46af-a92f-6de51a9ff3e5",
+          "shot_id": "b5a5af6e-c993-4e6b-ac6b-848dc2b49d50",
+          "outcome_id": "ea9f7d9f-3f6a-42e6-af90-73741a442246",
+          "method": "AM-06",
+          "label": "السؤال 5: السلامة",
+          "weight": 2,
+          "critical": true,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "f1aeb56e-9fde-49a3-964e-6b12727dc42a",
+          "shot_id": "592194cf-925a-4298-b91a-2dd331731a07",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-12",
+          "label": "البعدي: القانون الثالث لنيوتن",
+          "weight": 1,
+          "critical": false,
+          "recorded_only": true,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        },
+        {
+          "id": "6a3587d4-ca35-472d-9ef2-66b4448242e3",
+          "shot_id": "ecf1b156-3611-4622-9ce3-721399106f7f",
+          "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+          "method": "AM-11",
+          "label": "التقييم الذاتي: شرح انتقال الزخم",
+          "weight": 1,
+          "critical": false,
+          "recorded_only": false,
+          "on_optimal_path": true,
+          "time_target_seconds": null
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "59488838-b5f2-4e1b-81d7-b7c79a4ece76",
+      "code": "ENV-001",
+      "kind": "environment",
+      "title": "مختبر العلوم المدرسي",
+      "build_status": "proposed",
+      "platform": "",
+      "license": "amad_owned",
+      "spec": {
+        "zones": [
+          "طاولة التجارب",
+          "خزانة المواد والكواشف",
+          "الحوض وركن السلامة",
+          "السبورة وشاشة العرض",
+          "باب المختبر"
+        ],
+        "states": [
+          "هادئ قبل الحصة",
+          "أثناء التجربة",
+          "إنذار سلامة",
+          "مساءً بإضاءة خافتة"
+        ],
+        "source_count": 42
+      },
+      "image_url": null,
+      "plan_image_url": null
+    },
+    {
+      "id": "e9276ad0-61b9-4c72-a22c-6c20109ebd15",
+      "code": "ELM-006",
+      "kind": "element",
+      "title": "شاشة عرض المختبر",
+      "build_status": "built",
+      "platform": "Meta Quest 3 / PICO 4 / WebXR",
+      "license": "amad_owned",
+      "spec": {
+        "states": [
+          "جدول بيانات",
+          "رسم تخطيطي",
+          "منحنى الجهد والتيار",
+          "بث مباشر"
+        ],
+        "interactive": false
+      },
+      "image_url": null,
+      "plan_image_url": null
+    },
+    {
+      "id": "81d6ecd2-e666-4f8e-a7fd-a0a385a1fc34",
+      "code": "CHR-011",
+      "kind": "character",
+      "title": "معلم العلوم",
+      "build_status": "proposed",
+      "platform": "Meta Quest 3 / PICO 4 / WebXR",
+      "license": "amad_owned",
+      "spec": {
+        "age": "في الثلاثينات",
+        "role": "معلم العلوم في المرحلتين الابتدائية والمتوسطة",
+        "voice": "رجل سعودي ودود واضح",
+        "attire": "ثوب أبيض وشماغ وعقال، بلا معطف مختبر",
+        "dialect": "فصحى مبسطة تناسب طلاب الابتدائي والمتوسط"
+      },
+      "image_url": null,
+      "plan_image_url": null
+    }
+  ],
+  "knowledge_cards": [
+    {
+      "id": "f2a3ca9a-2a72-455b-ab00-1004ca4ecab0",
+      "code": "KC-1413",
+      "type": "procedure",
+      "title": "السلامة في التزلج",
+      "text": "ألبس معدات السلامة للتزلج: الخوذة وواقيات الذراع والساق، وأتأكد أن الأرضية مستوية وملساء وأفقية وخالية من العوائق، وأحافظ على ثبات اتجاهي وأبقي الزلاجتين متوازيتين.",
+      "source": {
+        "page": "81",
+        "title": "كراسة التجارب العملية — العلوم الصف الثالث المتوسط",
+        "publisher": "وزارة التعليم"
+      },
+      "status": "draft",
+      "error_code": null
+    },
+    {
+      "id": "4ea5dc1d-a3de-4ff3-88d2-0b7195e24837",
+      "code": "KC-1417",
+      "type": "common_error",
+      "title": "رد الفعل يلغي الفعل",
+      "text": "خطأ شائع: الظن أن قوة رد الفعل تلغي قوة الفعل فلا يتحرك أي جسم، والصواب أنهما تؤثران في جسمين مختلفين فلا تلغي إحداهما الأخرى.",
+      "source": {
+        "page": "—",
+        "title": "سجل الأخطاء الشائعة — المختبر العلمي التطبيقي الغامر (العلوم، قانون نيوتن الثالث وحفظ الزخم)",
+        "publisher": "وزارة التعليم"
+      },
+      "status": "draft",
+      "error_code": "E-M3-N3-01"
+    },
+    {
+      "id": "73be36db-948e-43b4-a829-7e167664193d",
+      "code": "KC-1414",
+      "type": "procedure",
+      "title": "خطوات دفع المتزلج",
+      "text": "أضع علامات عند 0 و5 و10 و15 م، ويقف متزلج عند الصفر ممسكاً خطاف الميزان النابضي، ويسحبه زميل بقوة ثابتة عبر المسافة كلها، فأقيس الزمن عند كل علامة وأسجل قراءة الميزان، ثم أكرر مع متزلجين مختلفي الكتلة بالقوة نفسها، ثم بقوة ثابتة جديدة.",
+      "source": {
+        "page": "81",
+        "title": "كراسة التجارب العملية — العلوم الصف الثالث المتوسط",
+        "publisher": "وزارة التعليم"
+      },
+      "status": "draft",
+      "error_code": null
+    },
+    {
+      "id": "a916baa1-eb7b-4554-843b-3ce351a8e8fb",
+      "code": "KC-1418",
+      "type": "common_error",
+      "title": "الزخم يضيع في التصادم",
+      "text": "خطأ شائع: الظن أن الزخم يختفي عند التصادم، والصواب أنه ينتقل من جسم إلى آخر ويبقى الزخم الكلي ثابتاً ما لم تؤثر قوى خارجية كالاحتكاك.",
+      "source": {
+        "page": "—",
+        "title": "سجل الأخطاء الشائعة — المختبر العلمي التطبيقي الغامر (العلوم، قانون نيوتن الثالث وحفظ الزخم)",
+        "publisher": "وزارة التعليم"
+      },
+      "status": "draft",
+      "error_code": "E-M3-N3-02"
+    },
+    {
+      "id": "3c40983c-fd88-49a1-9988-24a22cae51e5",
+      "code": "KC-1415",
+      "type": "fact",
+      "title": "القانون الثالث لنيوتن",
+      "text": "إذا أثر جسم بقوة في جسم آخر فإن الجسم الثاني يؤثر في الأول بقوة مساوية لها في المقدار ومعاكسة لها في الاتجاه، فعندما تدفع الحائط يدفعك بقوة مساوية، وقوتا الفعل ورد الفعل لا تلغي إحداهما الأخرى.",
+      "source": {
+        "page": "الفصل العاشر، الدرس الثاني",
+        "title": "كتاب الطالب — العلوم الصف الثالث المتوسط، الفصل الدراسي الثاني",
+        "publisher": "وزارة التعليم"
+      },
+      "status": "draft",
+      "error_code": null
+    },
+    {
+      "id": "675224b3-7305-4abe-81d4-bd9e6629ef91",
+      "code": "KC-1416",
+      "type": "definition",
+      "title": "الزخم وحفظه",
+      "text": "الزخم حاصل ضرب كتلة الجسم في سرعته المتجهة ووحدته كجم.م/ث، وبحسب قانون حفظ الزخم يبقى الزخم الكلي لمجموعة أجسام ثابتاً ما لم تؤثر فيها قوى خارجية، وفي التصادم ينتقل الزخم من جسم إلى آخر.",
+      "source": {
+        "page": "الفصل التاسع، الدرس الثالث",
+        "title": "كتاب الطالب — العلوم الصف الثالث المتوسط، الفصل الدراسي الثاني",
+        "publisher": "وزارة التعليم"
+      },
+      "status": "draft",
+      "error_code": null
+    }
+  ],
+  "scoring": {
+    "standard": "nasij-scoring/v1",
+    "project": {
+      "id": "72e8632a-9ac6-5654-b060-c41f56d04d49",
+      "title": "قانون نيوتن الثالث وحفظ الزخم",
+      "section": "F"
+    },
+    "config": {
+      "performance_weight": 0.6,
+      "quiz_weight": 0.4,
+      "pass_composite": 0.7,
+      "min_performance": 0.6,
+      "min_quiz": 0.5,
+      "critical_cap": 0.5,
+      "critical_max_per_scene": 3,
+      "hint_penalties": [
+        0.1,
+        0.25
+      ],
+      "false_alarm_free_ratio": 0.25,
+      "words_per_second": 2.2,
+      "seconds_per_option": 5,
+      "section_caps_minutes": {
+        "F": 42,
+        "P": 30,
+        "S": 20
+      },
+      "min_observations": {
+        "F": 2,
+        "P": 3,
+        "S": 3
+      },
+      "max_narration_seconds": 90
+    },
+    "scenes": [
+      {
+        "id": "de5f9a43-0445-402c-87df-936938509909",
+        "title": "التهيئة: الحائط يدفعك",
+        "purpose": "baseline",
+        "priority": 1,
+        "attempt_factors": [
+          1
+        ],
+        "hints_allowed": false,
+        "counts_in_score": false,
+        "max": 20,
+        "items": [
+          {
+            "id": "620636f7-c1b5-4d73-b065-c7d024a20638",
+            "shot_id": "0d30043c-3425-4603-89e7-38cc0e8de864",
+            "outcome_id": "ea9f7d9f-3f6a-42e6-af90-73741a442246",
+            "method": "AM-03",
+            "label": "اكتشاف خطأي السلامة قبل البدء",
+            "weight": 2,
+            "max": 20,
+            "critical": true,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "6413ba9b-52af-41bd-88b3-7ec0ea8033c6",
+            "shot_id": "ad8645c4-65ef-4a2d-93e3-a1e70ee9fd85",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-12",
+            "label": "القبلي: القانون الثالث لنيوتن",
+            "weight": 1,
+            "max": 10,
+            "critical": false,
+            "recorded_only": true,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          }
+        ]
+      },
+      {
+        "id": "51246eaf-a726-4021-8c39-d8ba75d1021b",
+        "title": "خطّط لرصدك",
+        "purpose": "formative",
+        "priority": 2,
+        "attempt_factors": [
+          1,
+          0.5,
+          0
+        ],
+        "hints_allowed": true,
+        "counts_in_score": true,
+        "max": 30,
+        "items": [
+          {
+            "id": "b8a87446-c708-4e15-810e-671aa43d8d6c",
+            "shot_id": "11b04c6f-ab1a-4a15-aa02-862ec0e6c603",
+            "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+            "method": "AM-04",
+            "label": "تصميم التجربة",
+            "weight": 2,
+            "max": 20,
+            "critical": true,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "e779926e-53a0-49ce-a41f-844bc5362fd6",
+            "shot_id": "1d079af5-5266-4620-9ea8-eb29e30e31a8",
+            "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+            "method": "AM-04",
+            "label": "صياغة الفرضية واختيارها",
+            "weight": 1,
+            "max": 10,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          }
+        ]
+      },
+      {
+        "id": "3ab24498-2c8d-4d26-944e-b466f2571094",
+        "title": "التجربة: السحب والالتقاط على الزلاجة",
+        "purpose": "formative",
+        "priority": 1,
+        "attempt_factors": [
+          1,
+          0.5,
+          0
+        ],
+        "hints_allowed": true,
+        "counts_in_score": true,
+        "max": 80,
+        "items": [
+          {
+            "id": "33075d4f-3ac7-46e1-965c-c795175067f8",
+            "shot_id": "be0f6db3-eeba-4a1a-9167-94632a69e9ac",
+            "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+            "method": "AM-02",
+            "label": "ترتيب خطوات التجربة",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "a6965908-9cdc-4681-b595-37cc46c9cf4e",
+            "shot_id": "35f922b9-2288-48da-bd18-0a587b5ff437",
+            "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+            "method": "AM-01",
+            "label": "رصد الحركة بقوة ثابتة",
+            "weight": 2,
+            "max": 20,
+            "critical": true,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "82741d0b-30aa-4782-bf67-ed60bd7d224c",
+            "shot_id": "31100f0c-22c7-44c0-a2a5-9711d8ed0f5a",
+            "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+            "method": "AM-01",
+            "label": "أثر الكتلة وزوج القوى",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "e9254f24-bda4-452d-8cc5-86c92ba5a7b0",
+            "shot_id": "1ff53605-2c0c-450e-aa5d-6b2b6e36ff01",
+            "outcome_id": "6fa17219-7521-4009-a7c3-594beb36f6b8",
+            "method": "AM-01",
+            "label": "تطبيق حفظ الزخم",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          }
+        ]
+      },
+      {
+        "id": "dec943ed-cae9-415d-9c87-d9a1250d36b6",
+        "title": "الاستنتاج: القوة والكتلة والتسارع، ثم أين يذهب الزخم؟",
+        "purpose": "formative",
+        "priority": 1,
+        "attempt_factors": [
+          1,
+          0.5,
+          0
+        ],
+        "hints_allowed": true,
+        "counts_in_score": true,
+        "max": 50,
+        "items": [
+          {
+            "id": "9a1fd6ce-21f0-4049-b518-66c3f9a9e494",
+            "shot_id": "296b3bad-2736-4be7-a66e-dc2b006f7093",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-04",
+            "label": "مقارنة النتيجة بالفرضية",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "41413bf6-3830-4b6c-880e-8d9ec932c07f",
+            "shot_id": "695b28fb-a558-485a-b8e4-7e60fe730c10",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-04",
+            "label": "استنتاج القانونين",
+            "weight": 3,
+            "max": 30,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          }
+        ]
+      },
+      {
+        "id": "2a503d4c-9b61-47b8-b596-3ce23bf869f2",
+        "title": "الاختبار الختامي والاستخلاص",
+        "purpose": "summative",
+        "priority": 1,
+        "attempt_factors": [
+          1
+        ],
+        "hints_allowed": false,
+        "counts_in_score": true,
+        "max": 110,
+        "items": [
+          {
+            "id": "01f20009-30b0-4801-92f3-652e9a5ff50b",
+            "shot_id": "f4dd7d28-54b4-4a13-b1ff-ead927d0c212",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-06",
+            "label": "السؤال 1: حساب الزخم",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "00929272-fdb8-41e3-abdf-8bc02a72e23e",
+            "shot_id": "aebd808c-d46f-4176-adbd-39795355b196",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-06",
+            "label": "السؤال 2: شرط حفظ الزخم",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "714bfdf5-11a7-42e0-9c42-4650cd3882a5",
+            "shot_id": "35590380-2942-4afe-a1e6-c2caa50663cb",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-06",
+            "label": "السؤال 3: زوج القوى",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "4c6588d5-69d5-4a62-9265-7dcc543b6457",
+            "shot_id": "bf3c3d60-3e38-4fcd-95c0-0c460ef02c34",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-06",
+            "label": "السؤال 4: الكتلة والتسارع",
+            "weight": 2,
+            "max": 20,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "8cb8f26a-c297-46af-a92f-6de51a9ff3e5",
+            "shot_id": "b5a5af6e-c993-4e6b-ac6b-848dc2b49d50",
+            "outcome_id": "ea9f7d9f-3f6a-42e6-af90-73741a442246",
+            "method": "AM-06",
+            "label": "السؤال 5: السلامة",
+            "weight": 2,
+            "max": 20,
+            "critical": true,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "f1aeb56e-9fde-49a3-964e-6b12727dc42a",
+            "shot_id": "592194cf-925a-4298-b91a-2dd331731a07",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-12",
+            "label": "البعدي: القانون الثالث لنيوتن",
+            "weight": 1,
+            "max": 10,
+            "critical": false,
+            "recorded_only": true,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          },
+          {
+            "id": "6a3587d4-ca35-472d-9ef2-66b4448242e3",
+            "shot_id": "ecf1b156-3611-4622-9ce3-721399106f7f",
+            "outcome_id": "4a4df852-daaa-4cfd-837d-a4434c24c46c",
+            "method": "AM-11",
+            "label": "التقييم الذاتي: شرح انتقال الزخم",
+            "weight": 1,
+            "max": 10,
+            "critical": false,
+            "recorded_only": false,
+            "on_optimal_path": true,
+            "time_target_seconds": null
+          }
+        ]
+      }
+    ],
+    "cmi5": {
+      "score_raw": "integer",
+      "score_min": 0,
+      "score_max": "sum of scene max over counted scenes",
+      "scaled": "performance",
+      "pass_rule": "composite>=pass_composite && performance>=min_performance && quiz>=min_quiz && !critical_open"
+    },
+    "xapi": {
+      "verbs": [
+        "attempted",
+        "answered",
+        "completed",
+        "passed",
+        "failed"
+      ],
+      "one_statement_per_attempt": true,
+      "standard": "IEEE 9274.1.1-2023"
+    }
+  }
+}
